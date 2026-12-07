@@ -1,0 +1,20 @@
+{
+  "name": "Soru Takip — YKS Öğrenci & Öğretmen Paneli",
+  "short_name": "Soru Takip",
+  "description": "7 öğrencili haftalık soru takibi, MEBİ TYT deneme analizleri, gelişim raporları ve 2026 Ziraat hedef netleri.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
